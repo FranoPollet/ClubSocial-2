@@ -44,15 +44,11 @@ namespace ClubSocial.ViewModels
                 if (SetProperty(ref _rutaComprobante, value))
                 {
                     OnPropertyChanged(nameof(TieneFoto));
-                    OnPropertyChanged(nameof(FotoPrevia));
                 }
             }
         }
 
         public bool TieneFoto => !string.IsNullOrEmpty(_rutaComprobante);
-
-        public ImageSource? FotoPrevia =>
-            TieneFoto ? ImageSource.FromFile(_rutaComprobante) : null;
 
         private string _mensaje = "Cargando gastos...";
         private bool _estaOcupado;

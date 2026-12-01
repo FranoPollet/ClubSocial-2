@@ -262,7 +262,7 @@
                             FontAttributes="Bold" />
 
                         <Image
-                            Source="{Binding FotoPrevia}"
+                            Source="{Binding RutaComprobante}"
                             IsVisible="{Binding TieneFoto}"
                             HeightRequest="180"
                             Aspect="AspectFit"
@@ -288,7 +288,7 @@
 
                     <Button
                         Text="Registrar gasto"
-                        Command="{Binding RegistrarGastoCommand}" />
+                        Command="{Binding RegistrarGastoCommand}" /> 
 
                 </VerticalStackLayout>
 
@@ -348,7 +348,7 @@
                                     TextColor="#526171" />
 
                                 <Image
-                                    Source="{Binding Comprobante}"
+                                    Source="{Binding RutaComprobante}"
                                     IsVisible="{Binding TieneComprobante}"
                                     HeightRequest="160"
                                     Aspect="AspectFit"

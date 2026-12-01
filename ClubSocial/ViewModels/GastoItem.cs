@@ -1,6 +1,4 @@
-﻿using System.IO;
-using ClubSocial.Models;
-using Microsoft.Maui.Controls;
+﻿using ClubSocial.Models;
 
 namespace ClubSocial.ViewModels
 {
@@ -28,11 +26,9 @@ namespace ClubSocial.ViewModels
             }
         }
 
-        // Tiene comprobante si hay una ruta y el archivo todavía existe
-        public bool TieneComprobante =>
-            !string.IsNullOrEmpty(Gasto.RutaComprobante) && File.Exists(Gasto.RutaComprobante);
+        // Solo expongo la ruta; es el XAML el que la convierte en imagen
+        public string RutaComprobante => Gasto.RutaComprobante;
 
-        public ImageSource? Comprobante =>
-            TieneComprobante ? ImageSource.FromFile(Gasto.RutaComprobante) : null;
+        public bool TieneComprobante => !string.IsNullOrEmpty(Gasto.RutaComprobante);
     }
 }
